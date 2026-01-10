@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <img src="overview/logo_AIVA.png" alt="Overview of images to classify" width="300">
+  <img src="paccy.PNG" alt="Overview of Netlogo Pac man maze" width="300">
 
 </p>
 <p align="center">
